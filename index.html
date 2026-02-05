@@ -1,0 +1,210 @@
+<!DOCTYPE html> 
+<html lang="en"> <!-- Used for pronouncing a text,text-direction and formatting -->
+<head>
+    <meta charset="UTF-8">  <!--Universal Translator, Stunt character and special symbols  -->
+    <meta name="viewport" content="width=\, initial-scale=1.0">  <!--Making the webpage user friendly in different devices  -->
+    <meta name="description" content="Bella-Vista-Authentic italian restaurant for serving fresh pasta, wood-fired pizzas and traditional italian cuisine in heart of the city">
+    <title>Bella-Vista Restaurant Authentic Italian cuisine </title>
+    <link rel="stylesheet" href="style.css">
+</head>  <!-- Head tag are basically the brain of the Webpage and used for storing the important information   -->
+<body> <!-- Body tag All our function are basically intact in our body tag -->
+    
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <div class="logo">
+                    <h1>Bella-Vista</h1>
+                    <span class="tagline">Authentic Italian Cuisine</span>
+
+                </div>
+                <ul class="nav-links">
+                    <li><a href="#Home">Home</a></li>
+                    <li><a href="#Menu">Menu</a></li>
+                    <li><a href="#About">About </a></li>
+                    <li><a href="#Contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+
+    </header>
+    <main>
+        <section id="home" class="hero">
+                <div class="hero-content">
+                    <h2>Welcome to Bella-Vista</h2>
+                    <p>Experience the Authentic taste of Italy in heart of the city</p>
+                    <div class="hero-buttons">
+                            <a href="#menu" class="btn btn-primary">View Menu</a>
+                            <a href="#contact" class="btn btn-Secondary">Make Reservation</a>
+                            
+
+                    </div>
+                </div>
+        </section>
+<section id="menu" class="menu">
+    <div class="container">
+        <h2 class="section-title">Our Menu</h2>
+        <p class="section-subtitle">Discover our carefully crafted dishes</p>
+    </div>
+</section>
+        <div class="menu_categories">
+    <div class="menu_category">
+        <h3>Appetizers</h3>
+        <div class="menu-items">
+            <div class="menu-item_info">
+                <h4>Brusheta Italian</h4>
+                <p>Fresh Tomatoes, Basil and Mozzarella on toasted bread.</p>
+                <span class="price">$10</span>
+            </div>
+            <div class="menu-item_info">
+                <h4>Margherita Pizza</h4>
+                <p>Fresh Tomatoes, Basil and Mozzarella on Sourdough Bread.</p>
+                <span class="price">$14</span>        
+            </div>    
+        </div>
+    </div>
+</div>
+
+    <section id="about" class="about">
+    <div class="container">
+        <h2 class="section-title">About Title Section</h2>
+        <div class="about_content">
+            <div class="about-text">
+                <h3>Our Story</h3>
+                <p>At Bella Vista, our journey began with a simple dream — to bring the heart of Italy to your table. Inspired by the rolling hills, sunlit vineyards, and family kitchens of our homeland, we opened our doors with a passion for authentic flavors and genuine hospitality. Every dish tells a story: of tradition passed down through generations, of fresh ingredients carefully chosen, and of the joy that comes from sharing a meal with loved ones.</p>
+                <p>Bella Vista is more than a restaurant; it is a place where friends become family, and every visit feels like coming home. From our kitchen to your heart, welcome to Bella Vista — where every view is beautiful, and every bite is unforgettable.</p>
+            </div>
+            <div class="about-image">
+                <img src="images/About.png.jpeg" alt="Restaurant Interior">
+            </div>
+        </div>
+    </div>
+</section>
+    <section id="contact" class="contact">
+    <div class="container">
+        <h2 class="section-title">Contact Us</h2>
+        <div class="contact-content">
+            <!-- LEFT COLUMN: Contact Info -->
+            <div class="contact-info">
+                <h3>Get In Touch</h3>
+
+                <div class="contact-item">
+                    <strong>Address:</strong>
+                    <p>Ground Floor, N Block, Bennett University Campus, Greater Noida</p>
+                </div>
+
+                <div class="contact-item">
+                    <strong>Phone:</strong>
+                    <p>999-8887-895</p>
+                </div>
+
+                <div class="contact-item">
+                    <strong>Email:</strong>
+                    <p>info@Bella-Vista.com</p>
+                </div>
+            </div>
+
+            <!-- RIGHT COLUMN: Reservation Form -->
+            <div class="contact-form">
+                <h3>Make A Reservation</h3>
+                <form>
+                    <div class="form-group">
+                        <label for="name">Full Name:</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Phone:</label>
+                        <input type="tel" id="phone" name="phone" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="date">Reservation Date:</label>
+                        <input type="date" id="date" name="date" required>    
+                    </div>
+
+                    <div class="form-group">
+                        <label for="time">Time:</label>
+                        <select id="time" name="time" required>
+                            <option value="">Select the Time</option>
+                            <option value="18:00">6:00 PM</option>
+                            <option value="19:00">7:00 PM</option>
+                            <option value="20:00">8:00 PM</option>
+                            <option value="21:00">9:00 PM</option>
+                            <option value="22:00">10:00 PM</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="guests">Number of Guests:</label>
+                        <select id="guests" name="guests" required>
+                            <option value="">Select number of guests</option>
+                            <option value="1">1 Guest</option>
+                            <option value="2">2 Guests</option>
+                            <option value="3">3 Guests</option>
+                            <option value="4">4 Guests</option>
+                            <option value="5">5+ Guests</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Special Requests:</label>
+                        <textarea id="message" name="message" rows="4" placeholder="Any special dietary requirements or requests..."></textarea>  
+                    </div>
+
+                    <button type="submit" class="btn btn-submit">
+                        Submit Reservation
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <div class="container">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Bella Vista</h3>
+                <p>Authentic Italian Cuisine in your City</p>
+            </div>
+
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4>Opening Hours</h4>
+                <p>Monday-Thursday: 11AM - 10PM</p>
+                <p>Friday-Saturday: 11AM - 11PM</p>
+                <p>Sunday: 12PM - 11PM</p>
+            </div>
+
+            <div class="footer-section">
+                <h4>Follow Us</h4>
+                <div class="social-links">
+                    <a href="#" class="social-link">Facebook</a>
+                    <a href="#" class="social-link">Instagram</a>
+                    <a href="#" class="social-link">Youtube</a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2024 Bella Vista Restaurant. All rights reserved.</p>
+        </div>
+    </div>
+</footer>
+    </main>
+</body>
+</html>
