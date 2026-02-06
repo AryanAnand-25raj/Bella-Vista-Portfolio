@@ -67,7 +67,7 @@ body
 {
     height: 80vh;
     background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), 
-                url('images/Layout.JPG.jpeg') center/cover;
+                url('images/layout.JPG.jpeg') center/cover;
     margin-top: 0;
     display: flex;
     align-items: center;  /* center the vertical part of  content web page  */
